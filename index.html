@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chinesisch Spiele-Portal · 中文课游戏大厅</title>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --card-bg: #ffffff;
+      --primary: #b9382c;
+      --primary-dark: #94291f;
+      --accent: #d9822b;
+      --text-main: #222222;
+      --text-muted: #5a5a5a;
+      --border: #e5dfd5;
+      --shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.5;
+      padding: 2rem 1rem 4rem;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 2.5rem;
+      padding: 2rem 1.5rem;
+      background: var(--card-bg);
+      border-radius: 16px;
+      border-top: 6px solid var(--primary);
+      box-shadow: var(--shadow);
+    }
+
+    .cn-title {
+      font-family: "DFKai-SB", "標楷體", "KaiTi", "STKaiti", serif;
+      font-size: 2.2rem;
+      color: var(--primary);
+      margin-bottom: 0.25rem;
+      letter-spacing: 2px;
+    }
+
+    h1 {
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 0.5rem;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 1rem;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.5rem;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
+    }
+
+    .badge {
+      display: inline-block;
+      background: #fdf2f0;
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+      align-self: flex-start;
+      border: 1px solid #f3d2ce;
+    }
+
+    .card-cn {
+      font-family: "DFKai-SB", "標楷體", "KaiTi", "STKaiti", serif;
+      font-size: 1.5rem;
+      color: var(--text-main);
+      margin-bottom: 0.15rem;
+    }
+
+    .card h2 {
+      font-size: 1.25rem;
+      color: var(--primary);
+      margin-bottom: 0.6rem;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-bottom: 1.4rem;
+    }
+
+    .btn {
+      display: block;
+      text-align: center;
+      background-color: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.75rem 1rem;
+      border-radius: 10px;
+      transition: background-color 0.15s ease;
+    }
+
+    .btn:hover {
+      background-color: var(--primary-dark);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 3rem;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="cn-title">中文课游戏大厅</div>
+      <h1>Chinesisch Spiele-Portal (Klasse 5–9)</h1>
+      <p class="subtitle">Alle unsere Lernspiele für den Unterricht und zum Üben zu Hause an einem Ort!</p>
+    </header>
+
+    <main class="grid">
+      <!-- Woche 3: Satz-Generator -->
+      <article class="card">
+        <div>
+          <span class="badge">Woche 3 · 第 3 周</span>
+          <div class="card-cn">造句转盘</div>
+          <h2>Satz-Generator</h2>
+          <p>Drehe die Glücksräder für Subjekt, Verb und Objekt, baue eigene chinesische Sätze und lies sie laut vor!</p>
+        </div>
+        <a class="btn" href="https://melodious-bubblegum-91a794.netlify.app/" target="_blank" rel="noopener noreferrer">
+          Spiel starten ▶
+        </a>
+      </article>
+
+      <!-- Woche 4: Hanzi-Memory -->
+      <article class="card">
+        <div>
+          <span class="badge">Woche 4 · 第 4 周</span>
+          <div class="card-cn">汉字记忆翻牌</div>
+          <h2>Hanzi-Memory</h2>
+          <p>Finde die passenden Paare aus Schriftzeichen (汉字), Pinyin und deutscher Bedeutung.</p>
+        </div>
+        <a class="btn" href="https://li-ping-yeh-jacobsen.github.io/Memory-Spiel-1/" target="_blank" rel="noopener noreferrer">
+          Spiel starten ▶
+        </a>
+      </article>
+
+      <!-- Woche 5: Satz-Puzzle -->
+      <article class="card">
+        <div>
+          <span class="badge">Woche 5 · 第 5 周</span>
+          <div class="card-cn">组装句子挑战</div>
+          <h2>Satz-Puzzle</h2>
+          <p>Trainiere die chinesische Goldene Wortstellung (Subjekt + Verb + Objekt) und puzzle richtige Sätze zusammen.</p>
+        </div>
+        <a class="btn" href="https://li-ping-yeh-jacobsen.github.io/Satz-Puzzle-1/" target="_blank" rel="noopener noreferrer">
+          Spiel starten ▶
+        </a>
+      </article>
+    </main>
+
+    <footer>
+      Chinesisch-Kurs · Klasse 5–9 · Viel Spaß beim Üben! (加油！)
+    </footer>
+  </div>
+</body>
+</html>
